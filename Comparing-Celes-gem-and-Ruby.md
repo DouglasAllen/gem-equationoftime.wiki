@@ -1,4 +1,7 @@
 ```ruby
+# https://github.com/tohka/celes
+# http://en.wikipedia.org/wiki/International_Atomic_Time
+
 require 'celes'
 require 'date'
 
