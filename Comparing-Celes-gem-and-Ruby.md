@@ -5,6 +5,6 @@ require 'date'
 p Celes::utctai(Celes::cal2jd(2000, 12, 23)[0] + Celes::cal2jd(2000, 12, 23)[1], 0)
 #=> [2451901.5, 0.00037037037037037035]
 
-Date.new(2000, 12, 23).ajd.to_f
+p Date.new(2000, 12, 23).ajd.to_f
 #=> 2451901.5
 ```
