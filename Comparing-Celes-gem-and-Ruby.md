@@ -16,4 +16,4 @@ The Celes method demonstrated shows two outputs. One is the AJD(Astronomical Jul
 p DateTime.jd(0.5 + 2451901.5 + 0.00037037037037037035)
 #=> #<DateTime: 2000-12-23T00:00:31+00:00 ((2451902j,31s,999987364n),+0s,2299161j)>
 ```
-```
+Notice the seconds for this date? As of this date there have been 31 seconds added.
