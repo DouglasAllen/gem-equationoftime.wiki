@@ -7,4 +7,7 @@ You may just install eot from:
 
     gem install eot
 
+This is just a placeholder or namespace holder.
+It installs all the requirements for the original equationoftime gem.
+
 
